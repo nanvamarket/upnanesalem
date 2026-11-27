@@ -1,0 +1,8 @@
+{
+  "name": "صنعت پخت | کاتالوگ ماشین‌آلات نانوایی",
+  "description": "کاتالوگ دیجیتال و قابل نصب ماشین‌آلات صنعتی نانوایی شامل فرهای پخت، خمیرگیر و خطوط اتوماتیک با نمایش ویدیو، گالری تصاویر و مشخصات فنی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
